@@ -39,7 +39,7 @@ Note the converter does not refit anything: it reads the *harmonic* force-consta
   (`gromos2amber` job option, `deployment/gadi_pmemd.sh` / Setonix pmemd shim),
   `atb_condensed_phase` (`engines/amber.py`) (and the NCMAS 2027 benchmarks, `ncmas_benchmarks`, retired 2026-11-26).
 - Not related to `amber_converter` (an unfinished GROMACS/ParmEd prototype; see its README).
-- `siblings.txt` tracks branch `pip-installable-packaging`; version in `VERSION` (1.2.1).
+- `siblings.txt` tracks branch `master`; version in `VERSION` (1.2.1).
 
 ## Tests
 
